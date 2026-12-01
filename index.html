@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#000000" />
+    <meta name="description" content="Eine Iris aus Licht. Eine stille, digitale Blumenstudie." />
+    <title>Ayame</title>
+    <script>
+      // The TypeScript entry needs Vite; local files use the self-contained build.
+      if (location.protocol === 'file:') location.replace(new URL('./Ayame.html', location.href));
+    </script>
+  </head>
+  <body>
+    <main id="app" aria-label="Eine violette Iris aus Licht auf schwarzem Hintergrund"></main>
+    <audio id="soundtrack" autoplay data-src="./my-love.mp3"></audio>
+    <div class="lyrics" lang="en"></div>
+    <p class="music-hint" role="status" aria-hidden="true">Antippen für Musik</p>
+    <button class="music" type="button" aria-label="My Love – Musik" aria-pressed="false" hidden>
+      <span class="music-notes" aria-hidden="true">▷</span><span>My Love</span>
+    </button>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
